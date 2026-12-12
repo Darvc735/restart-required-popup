@@ -5,7 +5,7 @@ ENTRY = (
     "No, we won't say what changed. Yes, your 40 tabs are about to become a memory."
 )
 
-def main() -> None:
+def write_entry() -> None:
     for target in (Path("/output/entry.txt"), Path("output/entry.txt")):
         try:
             target.parent.mkdir(parents=True, exist_ok=True)
@@ -14,4 +14,4 @@ def main() -> None:
             continue
 
 if __name__ == "__main__":
-    main()
+    write_entry()
